@@ -1,0 +1,7 @@
+dimensions = 10  #Number of values stored for each word
+learning_rate = 0.1  #Change value for weights
+learning_rate_decay = 0.5  #How much the learning rate decreases when loss plateus, lower value means bigger reduction in learning rate
+epochs = 2000  #Number of times it goes through training data
+precision = 4  #Number of decimal places for weights
+weights_range = (-0.1, 0.1)  #Range of inital weights
+decay = 0.9  #Memory of previous words from 0-1, higher number means better memory and lower decay
